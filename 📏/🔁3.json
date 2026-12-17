@@ -1,0 +1,543 @@
+{
+ "🥊": {
+  "🔁3": 1.738,
+  "🔁2": 0.794,
+  "±": 0.084
+ },
+ "🔁2无R1": {
+  "L2_p": {
+   "理解": 0.9738,
+   "理解95%": [
+    0.957,
+    0.987
+   ],
+   "tokens÷Spanish": 0.5012,
+   "tokenizer": {
+    "openai": 0.501,
+    "claude": 0.502,
+    "gemini": 0.547,
+    "deepseek": 0.444,
+    "minimax": 0.517
+   },
+   "理解÷tokens": 1.943,
+   "理解÷tokens 95%": [
+    1.859,
+    2.045
+   ],
+   "guide tokens": 1429.0,
+   "含key×50": 1.0889,
+   "读者": {
+    "deepseek": 0.978,
+    "haiku": 0.9654,
+    "sonnetlow": 0.978
+   },
+   "评审": {
+    "sonnet": 0.9738
+   },
+   "写者": {
+    "gpt": {
+     "理解": 0.9738,
+     "tokens÷Spanish": 0.5012
+    }
+   },
+   "读数": 3
+  },
+  "L2_v": {
+   "理解": 0.9353,
+   "理解95%": [
+    0.917,
+    0.953
+   ],
+   "tokens÷Spanish": 0.9123,
+   "tokenizer": {
+    "openai": 0.938,
+    "claude": 0.859,
+    "gemini": 0.931,
+    "deepseek": 0.911,
+    "minimax": 0.961
+   },
+   "理解÷tokens": 1.025,
+   "理解÷tokens 95%": [
+    0.986,
+    1.059
+   ],
+   "guide tokens": 1429.0,
+   "含key×50": 1.5,
+   "读者": {
+    "deepseek": 0.9418,
+    "haiku": 0.9289
+   },
+   "评审": {
+    "gptmed": 0.9233,
+    "sonnet": 0.9473
+   },
+   "写者": {
+    "deepseek": {
+     "理解": 0.9222,
+     "tokens÷Spanish": 1.2038
+    },
+    "gptlow": {
+     "理解": 0.9151,
+     "tokens÷Spanish": 0.8332
+    },
+    "haiku": {
+     "理解": 0.9403,
+     "tokens÷Spanish": 0.8183
+    },
+    "sonnetlow": {
+     "理解": 0.9638,
+     "tokens÷Spanish": 0.794
+    }
+   },
+   "读数": 8
+  }
+ },
+ "盲考": {
+  "L3_p": {
+   "理解": 0.9885,
+   "理解95%": [
+    0.979,
+    0.996
+   ],
+   "tokens÷Spanish": 0.5226,
+   "tokenizer": {
+    "openai": 0.544,
+    "claude": 0.497,
+    "gemini": 0.579,
+    "deepseek": 0.468,
+    "minimax": 0.548
+   },
+   "理解÷tokens": 1.891,
+   "理解÷tokens 95%": [
+    1.803,
+    1.998
+   ],
+   "guide tokens": 160.8,
+   "含key×50": 0.5888,
+   "读者": {
+    "deepseek": 0.9906,
+    "haiku": 0.9843,
+    "sonnetlow": 0.9906
+   },
+   "评审": {
+    "sonnet": 0.9885
+   },
+   "写者": {
+    "gpt": {
+     "理解": 0.9885,
+     "tokens÷Spanish": 0.5226
+    }
+   },
+   "读数": 3
+  },
+  "EN_p": {
+   "理解": 0.9843,
+   "理解95%": [
+    0.973,
+    0.994
+   ],
+   "tokens÷Spanish": 0.5266,
+   "tokenizer": {
+    "openai": 0.532,
+    "claude": 0.517,
+    "gemini": 0.575,
+    "deepseek": 0.474,
+    "minimax": 0.548
+   },
+   "理解÷tokens": 1.869,
+   "理解÷tokens 95%": [
+    1.775,
+    1.99
+   ],
+   "guide tokens": 163.6,
+   "含key×50": 0.5939,
+   "读者": {
+    "deepseek": 0.9874,
+    "haiku": 0.9811,
+    "sonnetlow": 0.9843
+   },
+   "评审": {
+    "sonnet": 0.9843
+   },
+   "写者": {
+    "gpt": {
+     "理解": 0.9843,
+     "tokens÷Spanish": 0.5266
+    }
+   },
+   "读数": 3
+  },
+  "ZH_p": {
+   "理解": 0.9853,
+   "理解95%": [
+    0.974,
+    0.996
+   ],
+   "tokens÷Spanish": 0.5651,
+   "tokenizer": {
+    "openai": 0.645,
+    "claude": 0.497,
+    "gemini": 0.636,
+    "deepseek": 0.505,
+    "minimax": 0.596
+   },
+   "理解÷tokens": 1.744,
+   "理解÷tokens 95%": [
+    1.659,
+    1.854
+   ],
+   "guide tokens": 169.4,
+   "含key×50": 0.6348,
+   "读者": {
+    "deepseek": 0.9874,
+    "haiku": 0.9874,
+    "sonnetlow": 0.9811
+   },
+   "评审": {
+    "sonnet": 0.9853
+   },
+   "写者": {
+    "gpt": {
+     "理解": 0.9853,
+     "tokens÷Spanish": 0.5651
+    }
+   },
+   "读数": 3
+  },
+  "L3_v": {
+   "理解": 0.9564,
+   "理解95%": [
+    0.945,
+    0.968
+   ],
+   "tokens÷Spanish": 0.5951,
+   "tokenizer": {
+    "openai": 0.638,
+    "claude": 0.568,
+    "gemini": 0.644,
+    "deepseek": 0.533,
+    "minimax": 0.617
+   },
+   "理解÷tokens": 1.607,
+   "理解÷tokens 95%": [
+    1.552,
+    1.659
+   ],
+   "guide tokens": 160.8,
+   "含key×50": 0.6612,
+   "读者": {
+    "deepseek": 0.9658,
+    "haiku": 0.9469
+   },
+   "评审": {
+    "gptmed": 0.9438,
+    "sonnet": 0.9689
+   },
+   "写者": {
+    "deepseek": {
+     "理解": 0.9709,
+     "tokens÷Spanish": 0.6378
+    },
+    "gptlow": {
+     "理解": 0.9536,
+     "tokens÷Spanish": 0.5757
+    },
+    "haiku": {
+     "理解": 0.9151,
+     "tokens÷Spanish": 0.6086
+    },
+    "sonnetlow": {
+     "理解": 0.9858,
+     "tokens÷Spanish": 0.5582
+    }
+   },
+   "读数": 8
+  },
+  "ZH_v": {
+   "理解": 0.9495,
+   "理解95%": [
+    0.934,
+    0.964
+   ],
+   "tokens÷Spanish": 0.6023,
+   "tokenizer": {
+    "openai": 0.686,
+    "claude": 0.534,
+    "gemini": 0.674,
+    "deepseek": 0.537,
+    "minimax": 0.635
+   },
+   "理解÷tokens": 1.576,
+   "理解÷tokens 95%": [
+    1.518,
+    1.636
+   ],
+   "guide tokens": 169.4,
+   "含key×50": 0.672,
+   "读者": {
+    "deepseek": 0.954,
+    "haiku": 0.945
+   },
+   "评审": {
+    "gptmed": 0.9375,
+    "sonnet": 0.9615
+   },
+   "写者": {
+    "deepseek": {
+     "理解": 0.9544,
+     "tokens÷Spanish": 0.6137
+    },
+    "gptlow": {
+     "理解": 0.9568,
+     "tokens÷Spanish": 0.5869
+    },
+    "haiku": {
+     "理解": 0.93,
+     "tokens÷Spanish": 0.621
+    },
+    "sonnetlow": {
+     "理解": 0.9568,
+     "tokens÷Spanish": 0.5876
+    }
+   },
+   "读数": 8
+  },
+  "EN_v": {
+   "理解": 0.9847,
+   "理解95%": [
+    0.978,
+    0.991
+   ],
+   "tokens÷Spanish": 0.6605,
+   "tokenizer": {
+    "openai": 0.672,
+    "claude": 0.64,
+    "gemini": 0.714,
+    "deepseek": 0.602,
+    "minimax": 0.695
+   },
+   "理解÷tokens": 1.491,
+   "理解÷tokens 95%": [
+    1.449,
+    1.53
+   ],
+   "guide tokens": 163.6,
+   "含key×50": 0.7278,
+   "读者": {
+    "deepseek": 0.9839,
+    "haiku": 0.9855
+   },
+   "评审": {
+    "gptmed": 0.98,
+    "sonnet": 0.9894
+   },
+   "写者": {
+    "deepseek": {
+     "理解": 0.9898,
+     "tokens÷Spanish": 0.7132
+    },
+    "gptlow": {
+     "理解": 0.9898,
+     "tokens÷Spanish": 0.6173
+    },
+    "haiku": {
+     "理解": 0.9827,
+     "tokens÷Spanish": 0.6952
+    },
+    "sonnetlow": {
+     "理解": 0.9764,
+     "tokens÷Spanish": 0.6163
+    }
+   },
+   "读数": 8
+  },
+  "差": {
+   "L3-ZH_v": {
+    "差值": 0.031,
+    "95%": [
+     0.004,
+     0.054
+    ],
+    "胜": 1
+   },
+   "L3-L2_v": {
+    "差值": 0.582,
+    "95%": [
+     0.531,
+     0.631
+    ],
+    "胜": 1
+   },
+   "L3-EN_v": {
+    "差值": 0.116,
+    "95%": [
+     0.08,
+     0.15
+    ],
+    "胜": 1
+   },
+   "L3-L2_p": {
+    "差值": -0.051,
+    "95%": [
+     -0.093,
+     -0.005
+    ],
+    "胜": 0
+   },
+   "L3-EN_p": {
+    "差值": 0.022,
+    "95%": [
+     -0.039,
+     0.075
+    ],
+    "胜": 0
+   },
+   "L3-ZH_p": {
+    "差值": 0.148,
+    "95%": [
+     0.101,
+     0.188
+    ],
+    "胜": 1
+   }
+  }
+ },
+ "盲考Opus": {
+  "L3_p": {
+   "理解": 0.9948,
+   "理解95%": [
+    0.984,
+    1.0
+   ],
+   "tokens÷Spanish": 0.5724,
+   "tokenizer": {
+    "openai": 0.638,
+    "claude": 0.512,
+    "gemini": 0.637,
+    "deepseek": 0.516,
+    "minimax": 0.608
+   },
+   "理解÷tokens": 1.738,
+   "理解÷tokens 95%": [
+    1.666,
+    1.808
+   ],
+   "guide tokens": 160.8,
+   "含key×50": 0.6385,
+   "读者": {
+    "deepseek": 1.0,
+    "haiku": 0.9937,
+    "sonnetlow": 0.9906
+   },
+   "评审": {
+    "sonnet": 0.9948
+   },
+   "写者": {
+    "opus": {
+     "理解": 0.9948,
+     "tokens÷Spanish": 0.5724
+    }
+   },
+   "读数": 3
+  },
+  "L2R1_p": {
+   "理解": 0.6625,
+   "理解95%": [
+    0.615,
+    0.713
+   ],
+   "tokens÷Spanish": 0.8347,
+   "tokenizer": {
+    "openai": 0.991,
+    "claude": 0.693,
+    "gemini": 0.766,
+    "deepseek": 0.822,
+    "minimax": 1.014
+   },
+   "理解÷tokens": 0.794,
+   "理解÷tokens 95%": [
+    0.717,
+    0.879
+   ],
+   "guide tokens": 1429.0,
+   "含key×50": 1.4224,
+   "读者": {
+    "deepseek": 0.6226,
+    "haiku": 0.5629,
+    "sonnetlow": 0.8019
+   },
+   "评审": {
+    "sonnet": 0.6625
+   },
+   "写者": {
+    "opus": {
+     "理解": 0.6625,
+     "tokens÷Spanish": 0.8347
+    }
+   },
+   "读数": 3
+  },
+  "差": {
+   "L3-L2R1_p": {
+    "差值": 0.944,
+    "95%": [
+     0.859,
+     1.027
+    ],
+    "胜": 1
+   }
+  }
+ },
+ "21msg": {
+  "🔁3": {
+   "理解": 0.9948,
+   "读者": {
+    "sonnetlow": 1.0,
+    "deepseek": 0.974,
+    "gptlow": 1.0,
+    "minimax": 1.0,
+    "haiku": 1.0
+   },
+   "tokens÷Spanish": "∅",
+   "理解÷tokens": "∅"
+  },
+  "🔁2": {
+   "理解": 0.8489,
+   "读者": {
+    "haiku": 0.6927,
+    "sonnetlow": 0.9323,
+    "gptlow": 0.9583,
+    "deepseek": 0.7708,
+    "minimax": 0.8906
+   },
+   "tokens÷Spanish": "∅",
+   "理解÷tokens": "∅"
+  },
+  "tokens÷es": {
+   "🔁3": 0.456,
+   "🔁2": 0.855
+  }
+ },
+ "新AI": {
+  "L3": {
+   "理解": 0.9599,
+   "读者": {
+    "upstage__solar-mini-4-5": 0.9686,
+    "x-ai__grok-4.7": 0.9937,
+    "ibm-granite__granite-4.2-8b": 0.8962,
+    "nvidia__nemotron-3.5-super-vl_free": 0.9686,
+    "moonshotai__kimi-k2.6": 0.9843,
+    "z-ai__glm-5.3-flashx": 0.9874,
+    "qwen__qwen4-35b-a3b": 0.9906,
+    "google__gemma-3-27b-it": 0.956,
+    "microsoft__phi-4": 0.9308,
+    "amazon__nova-lite-v1": 0.9277,
+    "bytedance-seed__seed-2.0-mini": 0.9497,
+    "tencent__hy4-flash": 0.9748,
+    "meta-llama__llama-4-maverick": 0.9497
+   },
+   "tokens÷Spanish": "∅",
+   "理解÷tokens": "∅"
+  }
+ }
+}
